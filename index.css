@@ -1,0 +1,13 @@
+body{
+    background-image: url("./mern.webp");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.box{
+    background-color: aqua;
+    color: white;
+}
+.img{
+    text-align: center;
+}
